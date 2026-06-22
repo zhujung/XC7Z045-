@@ -1,0 +1,175 @@
+(ExpressProject "Z7045"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "17.4-2019 S035 (4083846)  [1/14/2023]-[06/22/26]")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    ("Allegro Netlist Directory" "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\z7045.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (Board_sim_option "VHDL_flow")
+    (Display_Online_DRC_Results "FALSE"))
+  (Folder "Layout")
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (Folder "Logs")
+  (MPSSessionName "÷Ï")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" "f:\pcb_project\z7045\z7045.dsn")
+      (Path "Design Resources" "f:\pcb_project\z7045\z7045.dsn" "TOP")
+      (Path "Design Resources" "f:\pcb_project\z7045\z7045.dsn" "GD32F103")
+      (Path "Design Resources" "f:\pcb_project\z7045\z7045.dsn" "INTERFACE")
+      (Path "Design Resources" "f:\pcb_project\z7045\z7045.dsn" "POWER")
+      (Path "Design Resources" "f:\pcb_project\z7045\z7045.dsn"
+         "XC7Z045-2FFG900I")
+      (Select "Design Resources" "f:\pcb_project\z7045\z7045.dsn"
+         "XC7Z045-2FFG900I" "P14.XC7Z045_PS_RGMII_EMMC_RS422"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 153 0 895"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 28 5 1721 28 917")
+        (Scroll "-247 -8")
+        (Zoom "72")
+        (Occurrence "/XC7Z045-2FFG900I and Signal Process"))
+      (Path "F:\PCB_PROJECT\Z7045\Z7045.DSN")
+      (Schematic "XC7Z045-2FFG900I")
+      (Page "P19.AD9518"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 0 0 5 1721 28 917")
+        (Scroll "-255 4")
+        (Zoom "121")
+        (Occurrence "/XC7Z045-2FFG900I and Signal Process"))
+      (Path "F:\PCB_PROJECT\Z7045\Z7045.DSN")
+      (Schematic "XC7Z045-2FFG900I")
+      (Page "P21.XC7Z045_WATCHDOG"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1721 28 917")
+        (Scroll "-15 40")
+        (Zoom "100")
+        (Occurrence "/XC7Z045-2FFG900I and Signal Process"))
+      (Path "F:\PCB_PROJECT\Z7045\Z7045.DSN")
+      (Schematic "XC7Z045-2FFG900I")
+      (Page "P14.XC7Z045_PS_RGMII_EMMC_RS422")))
+  (PartMRUSelector
+    (GND
+      (LibraryName "D:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (RESISTOR
+      (FullPartName "RESISTOR.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (NF_C
+      (FullPartName "NF_C.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (VCC_BAR
+      (LibraryName "D:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    ("Ferrite Bead"
+      (FullPartName "Ferrite Bead.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (CAP_NP
+      (FullPartName "CAP_NP.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (LMK61A2-100M00SIAT
+      (FullPartName "LMK61A2-100M00SIAT.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (OFFPAGELEFT-R
+      (LibraryName "D:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (TESTPOINT-A
+      (FullPartName "TESTPOINT-A.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (OFFPAGELEFT-L
+      (LibraryName "D:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (LED
+      (FullPartName "LED.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (MOSFET-N-ENHANCE
+      (FullPartName "MOSFET-N-ENHANCE.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (MAX706
+      (FullPartName "MAX706.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (ADCLK914
+      (FullPartName "ADCLK914.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (RFT4042G
+      (FullPartName "RFT4042G.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (RFT4042A
+      (FullPartName "RFT4042A.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (AD9518-0ABCPZ
+      (FullPartName "AD9518-0ABCPZ.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (PORTLEFT-L
+      (LibraryName "D:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (MAX3491AEASD
+      (FullPartName "MAX3491AEASD.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (TXS0108ERGYR
+      (FullPartName "TXS0108ERGYR.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (SWITCH_PRESS_4P
+      (FullPartName "SWITCH_PRESS_4P.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (MAX811MEUS+T
+      (FullPartName "MAX811MEUS+T.Normal")
+      (LibraryName
+         "C:\USERS\÷Ï\DOWNLOADS\LIB_MAX811MEUS+T\MAX811MEUS+T\CAPTURE\MAX811MEUS+T.OLB")
+      (DeviceIndex "0"))
+    (HEADER1X3
+      (FullPartName "HEADER1X3.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (TVS-BI
+      (FullPartName "TVS-BI.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0"))
+    (MAX3232
+      (FullPartName "MAX3232.Normal")
+      (LibraryName "D:\SCHPCB_DATABASE\CADENCE\SYMBOL\SYMBOL.OLB")
+      (DeviceIndex "0")))
+  (LastUsedLibraryBrowseDirectory "D:\Cadence\SPB_17.4\tools\capture\library"))
